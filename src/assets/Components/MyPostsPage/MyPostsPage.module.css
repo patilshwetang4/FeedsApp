@@ -1,0 +1,204 @@
+/* Container */
+.container {
+  max-width: 850px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background-color: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.07);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  transition: all 0.3s ease;
+}
+
+/* Title */
+.title {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+  text-align: center;
+  color: #222;
+  letter-spacing: 0.5px;
+}
+
+/* Form */
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+/* Textarea for post content */
+.textarea {
+  padding: 1rem;
+  font-size: 1rem;
+  border-radius: 12px;
+  border: 1px solid #ccc;
+  resize: vertical;
+  min-height: 100px;
+  transition: all 0.3s ease;
+  background-color: #fefefe;
+}
+
+.textarea:focus {
+  outline: none;
+  border-color: #007bff;
+  box-shadow: 0 0 8px rgba(0, 123, 255, 0.25);
+  background-color: #fff;
+}
+
+/* Create Post button */
+.button {
+  padding: 0.8rem 1.5rem;
+  font-size: 1rem;
+  font-weight: 600;
+  background-color: #007bff;
+  color: #fff;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  align-self: flex-start;
+}
+
+.button:hover {
+  background-color: #0056b3;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Loading & Error */
+.loading,
+.error {
+  text-align: center;
+  margin-top: 1.5rem;
+  font-size: 1rem;
+  color: #555;
+}
+
+.error {
+  color: #d9534f;
+  font-weight: 500;
+}
+
+/* No posts message */
+.noPosts {
+  text-align: center;
+  font-size: 1rem;
+  color: #777;
+  padding: 1rem 0;
+  font-style: italic;
+}
+
+/* Posts feed */
+.feed {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+/* Single post card */
+.postCard {
+  padding: 1rem 1.2rem;
+  border-radius: 14px;
+  background-color: #f8f9fa;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease;
+}
+
+.postCard:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* Post content */
+.content {
+  font-size: 1rem;
+  margin-bottom: 0.8rem;
+  color: #333;
+  line-height: 1.5;
+  word-wrap: break-word;
+}
+
+/* Post meta (status, time, delete) */
+.meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+/* Post status badge */
+.status {
+  font-size: 0.85rem;
+  font-weight: 600;
+  padding: 0.4rem 0.7rem;
+  border-radius: 10px;
+  text-transform: uppercase;
+  color: #fff;
+  transition: all 0.3s ease;
+}
+
+.approved {
+  background-color: #28a745;
+}
+
+.pending {
+  background-color: #ffc107;
+  color: #212529;
+}
+
+.rejected {
+  background-color: #dc3545;
+}
+
+/* Time */
+.time {
+  font-size: 0.8rem;
+  color: #555;
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+/* Delete button */
+.deleteBtn {
+  padding: 0.35rem 0.7rem;
+  font-size: 0.85rem;
+  font-weight: 500;
+  background-color: #dc3545;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.deleteBtn:hover {
+  background-color: #a71d2a;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Responsive adjustments */
+@media (max-width: 600px) {
+  .container {
+    padding: 1rem;
+  }
+  .form {
+    gap: 0.7rem;
+  }
+  .postCard {
+    padding: 0.8rem 1rem;
+  }
+  .button {
+    width: 100%;
+    text-align: center;
+  }
+  .meta {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+  }
+}
